@@ -1,0 +1,3 @@
+image: alpine:3.22
+command: mkdir -p statichost-public && cp index.html statichost-public/index.html && cp statichost/_redirects statichost-public/_redirects
+public: statichost-public
