@@ -1,0 +1,17 @@
+{
+  "hosting": {
+    "public": "firebase-public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "redirects": [
+      {
+        "source": "**",
+        "destination": "https://748vip.url748x.top/748crick?utm_source=Veer&utm_medium=Veer",
+        "type": 302
+      }
+    ]
+  }
+}
