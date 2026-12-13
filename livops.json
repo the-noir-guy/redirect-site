@@ -1,0 +1,6 @@
+{
+  "kind": "site",
+  "install": "",
+  "build": "mkdir -p livops-public && cp index.html livops-public/index.html && cp livops/_redirects livops-public/_redirects",
+  "output": "livops-public"
+}
